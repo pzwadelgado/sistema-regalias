@@ -1,0 +1,18 @@
+{"fecha":"2026-01-10T07:08:58.000Z","id":"5660","nombre":"MARIA JOSE BRENES MORERA","items":[{"nombre":"Soda","cantidad":1},{"nombre":"Bolsa de Producto","cantidad":1},{"nombre":"Mantequilla Chocodelicia","cantidad":1}]}
+{"fecha":"2026-01-10T07:10:35.000Z","id":"5660","nombre":"MARIA JOSE BRENES MORERA","items":[{"nombre":"Surtida","cantidad":1},{"nombre":"Soda","cantidad":2}]}
+{"fecha":"2026-01-10T07:15:58.000Z","id":"5660","nombre":"MARIA JOSE BRENES MORERA","items":[{"nombre":"Bolsa de Producto","cantidad":1},{"nombre":"Soda","cantidad":1},{"nombre":"Mantequilla Chocodelicia","cantidad":1}]}
+{"fecha":"2026-01-10T07:27:26.000Z","id":"5660","nombre":"MARIA JOSE BRENES MORERA","items":[{"nombre":"Soda","cantidad":1}]}
+{"fecha":"2026-01-10T10:39:03.000Z","id":"5659","nombre":"GABRIELA MARIA EDUARTE NUÑEZ","items":[{"nombre":"Cumpleaños","cantidad":1},{"nombre":"Regalia","cantidad":6}]}
+{"fecha":"2026-01-10T10:48:20.000Z","id":"5658","nombre":"WILLIAM ALFARO DELGADO","items":[{"nombre":"Soda","cantidad":1}]}
+{"fecha":"2026-01-11T06:17:20.000Z","id":"5658","nombre":"WILLIAM ALFARO DELGADO","items":[{"nombre":"Soda","cantidad":1},{"nombre":"Regalia","cantidad":1},{"nombre":"Surtida","cantidad":3}]}
+{"fecha":"2026-01-11T06:18:02.000Z","id":"5660","nombre":"MARIA JOSE BRENES MORERA","items":[{"nombre":"Soda","cantidad":2}]}
+{"fecha":"2026-01-11T07:24:27.000Z","id":"5658","nombre":"WILLIAM ALFARO DELGADO","items":[{"nombre":"Surtida","cantidad":1},{"nombre":"Soda","cantidad":2},{"nombre":"Regalia","cantidad":1}]}
+{"fecha":"2026-01-11T07:27:56.000Z","id":"5658","nombre":"WILLIAM ALFARO DELGADO","items":[{"nombre":"Surtida","cantidad":1},{"nombre":"Regalia","cantidad":1},{"nombre":"Soda","cantidad":1}]}
+{"fecha":"2026-01-11T07:34:04.000Z","id":"5660","nombre":"MARIA JOSE BRENES MORERA","items":[{"nombre":"Surtida","cantidad":1},{"nombre":"Soda","cantidad":1},{"nombre":"Regalia","cantidad":1},{"nombre":"Cumpleaños (Bolsa de Producto)","cantidad":1}]}
+{"fecha":"2026-01-11T11:35:20.000Z","id":"5658","nombre":"WILLIAM ALFARO DELGADO","items":[{"nombre":"Chicky Navidad","cantidad":1}]}
+{"fecha":"2026-01-11T11:35:36.000Z","id":"5658","nombre":"WILLIAM ALFARO DELGADO","items":[{"nombre":"Regalia","cantidad":1}]}
+{"fecha":"2026-01-11T11:36:16.000Z","id":"5658","nombre":"WILLIAM ALFARO DELGADO","items":[{"nombre":"Surtida","cantidad":2}]}
+{"fecha":"2026-01-15T02:03:22.909Z","id":"5658","nombre":"WILLIAM ALFARO DELGADO","items":[{"nombre":"Surtida","tipo":"galleta","cantidad":1},{"nombre":"Soda","tipo":"galleta","cantidad":2},{"nombre":"Regalia","tipo":"extra","cantidad":1}]}
+{"fecha":"2026-01-15T02:11:07.688Z","id":"5660","nombre":"MARIA JOSE BRENES MORERA","items":[{"nombre":"Soda","tipo":"galleta","cantidad":1},{"nombre":"Cumpleaños (Bolsa de Producto)","tipo":"especial","cantidad":1}]}
+{"fecha":"2026-01-16T03:23:35.762Z","id":"5660","nombre":"MARIA JOSE BRENES MORERA","items":[{"nombre":"Regalia","tipo":"extra","cantidad":1}]}
+{"fecha":"2026-01-16T06:17:38.908Z","id":"5658","nombre":"WILLIAM ALFARO DELGADO","items":[{"nombre":"Regalia","tipo":"extra","cantidad":1}]}
